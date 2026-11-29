@@ -1,5 +1,5 @@
 // Hozmag service worker. When you change files on GitHub, raise the version: hozmag-v2, v3 ...
-const CACHE = 'hozmag-v5';
+const CACHE = 'hozmag-v6';
 const PHOTOS = 'hozmag-photos';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
